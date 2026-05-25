@@ -58,7 +58,7 @@ export function useUser() {
 
   function login(username: string) {
     // Register in Google Sheets (fire and forget)
-    api.registerUser(username).catch(() => {});
+  //  api.registerUser(username).catch(() => {});
     const existing = localStorage.getItem('dsq_user');
     if (existing) {
       const parsed = JSON.parse(existing);
